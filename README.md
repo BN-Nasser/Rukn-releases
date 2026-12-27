@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icon.png" width="112" alt="Rukn icon">
+<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icon.svg" width="112" alt="Rukn icon">
 
 # رُكن · Rukn
 
 **تطبيق إسلامي متكامل يعمل دون اتصال — المصحف، التفسير، الأذكار، مواقيت الصلاة ومكتبة ضخمة.**
 **An offline-first Islamic app — Quran, tafsir, adhkar, prayer times and a large library.**
 
-[![Latest release](https://img.shields.io/github/v/release/BN-Nasser/Rukn-releases?style=for-the-badge&color=c9a227)](https://github.com/BN-Nasser/Rukn-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/BN-Nasser/Rukn-releases/total?style=for-the-badge&color=c9a227)](https://github.com/BN-Nasser/Rukn-releases/releases)
-[![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-c9a227?style=for-the-badge)](#license)
+[![Latest release](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/badges/latest-release.svg)](https://github.com/BN-Nasser/Rukn-releases/releases/latest)
+[![Downloads](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/badges/downloads.svg)](https://github.com/BN-Nasser/Rukn-releases/releases)
+[![License: GPL-3.0](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/badges/license.svg)](#license)
 
 [**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/download.svg" width="18" height="18" alt=""> تحميل أحدث إصدار**](https://github.com/BN-Nasser/Rukn-releases/releases/latest) ·
 [**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> الموقع**](https://get-rukn.vercel.app) ·
