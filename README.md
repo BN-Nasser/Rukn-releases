@@ -2,40 +2,39 @@
 
 <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icon.svg" width="112" alt="Rukn icon">
 
-# رُكن · Rukn
+# Rukn
 
-**تطبيق إسلامي متكامل يعمل دون اتصال — المصحف، التفسير، الأذكار، مواقيت الصلاة ومكتبة ضخمة.**
 **An offline-first Islamic app — Quran, tafsir, adhkar, prayer times and a large library.**
 
 [![Latest release](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/badges/latest-release.svg)](https://github.com/BN-Nasser/Rukn-releases/releases/latest) [![Downloads](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/badges/downloads.svg)](https://github.com/BN-Nasser/Rukn-releases/releases) [![License: GPL-3.0](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/badges/license.svg)](#license)
 
-[**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/download.svg" width="18" height="18" alt=""> تحميل أحدث إصدار**](https://github.com/BN-Nasser/Rukn-releases/releases/latest) · [**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> الموقع**](https://get-rukn.vercel.app) · [**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/package.svg" width="18" height="18" alt=""> كل الإصدارات**](https://github.com/BN-Nasser/Rukn-releases/releases)
+[**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/download.svg" width="18" height="18" alt=""> Download the latest release**](https://github.com/BN-Nasser/Rukn-releases/releases/latest) · [**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> Website**](https://get-rukn.vercel.app) · [**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/package.svg" width="18" height="18" alt=""> All releases**](https://github.com/BN-Nasser/Rukn-releases/releases)
 
 </div>
 
 ---
 
-## لقطات من التطبيق · Screenshots
+## Screenshots
 
-<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-home-gold-dark.png" width="860" alt="الرئيسية">
+<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-home-gold-dark.png" width="860" alt="Home">
 
-| المصحف | مواقيت الصلاة |
+| Quran | Prayer times |
 |---|---|
-| ![المصحف](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-quran-reader.png) | ![مواقيت الصلاة](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-prayer.png) |
+| ![Quran reader](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-quran-reader.png) | ![Prayer times](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-prayer.png) |
 
-| الختمة | الثيمات |
+| Khatmah | Themes |
 |---|---|
-| ![الختمة](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-khatmah.png) | ![الثيمات](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-themes.png) |
+| ![Khatmah](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-khatmah.png) | ![Themes](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-themes.png) |
 
-## التحميل · Download
+## Download
 
-| النظام | التحميل |
+| Platform | Download |
 |---|---|
 | <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — Snap** | `sudo snap install rukn` |
-| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — APT (Ubuntu)** | انظر بالأسفل |
-| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — AppImage / .deb / Flatpak** | [أحدث إصدار](https://github.com/BN-Nasser/Rukn-releases/releases/latest) |
-| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/windows.svg" width="18" height="18" alt=""> **Windows** | [أحدث إصدار](https://github.com/BN-Nasser/Rukn-releases/releases/latest) |
-| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> **الموقع** | [get-rukn.vercel.app](https://get-rukn.vercel.app) |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — APT (Ubuntu)** | See below |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — AppImage / .deb / Flatpak** | [Latest release](https://github.com/BN-Nasser/Rukn-releases/releases/latest) |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/windows.svg" width="18" height="18" alt=""> **Windows** | [Latest release](https://github.com/BN-Nasser/Rukn-releases/releases/latest) |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> **Website** | [get-rukn.vercel.app](https://get-rukn.vercel.app) |
 
 ### Linux — APT
 
@@ -51,19 +50,18 @@ sudo apt install rukn
 sudo snap install rukn
 ```
 
-## ما بداخله · What's inside
+## What's inside
 
-- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/book.svg" width="18" height="18" alt=""> **المصحف** — صفحات بخطوط المصحف الدقيقة، مع التفسير في الصفحة المقابلة.
-- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/bookmark.svg" width="18" height="18" alt=""> **سبعة تفاسير حرفية** — الميسر، الجلالين، السعدي، البغوي، ابن كثير، القرطبي، الطبري.
-- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/beads.svg" width="18" height="18" alt=""> **الأذكار وحصن المسلم** — بتصنيفات واضحة وعدّادات.
-- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/mosque.svg" width="18" height="18" alt=""> **مواقيت الصلاة** — مع التنبيهات.
-- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/repeat.svg" width="18" height="18" alt=""> **الختمة** — معالج تكرار ومتابعة للورد اليومي.
-- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/cap.svg" width="18" height="18" alt=""> **دورات وكتب** — مكتبة كبيرة تُحمَّل عند الحاجة.
-- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/moon.svg" width="18" height="18" alt=""> **يعمل دون اتصال** — بياناتك على جهازك، بثيمات فاخرة وواجهة عربية كاملة.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/book.svg" width="18" height="18" alt=""> **Quran** — pages in exact Mushaf fonts, with tafsir on the facing page.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/bookmark.svg" width="18" height="18" alt=""> **Seven verbatim tafsirs** — Al-Muyassar, Al-Jalalayn, As-Saadi, Al-Baghawi, Ibn Kathir, Al-Qurtubi, and At-Tabari.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/beads.svg" width="18" height="18" alt=""> **Adhkar and Hisn al-Muslim** — clear categories with counters.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/mosque.svg" width="18" height="18" alt=""> **Prayer times** — with notifications.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/repeat.svg" width="18" height="18" alt=""> **Khatmah** — a repetition wizard and daily portion tracking.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/cap.svg" width="18" height="18" alt=""> **Courses and books** — a large library downloaded on demand.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/moon.svg" width="18" height="18" alt=""> **Works offline** — your data stays on your device, with premium themes and a complete Arabic interface.
 
-## عن هذا المستودع
+## About this repository
 
-هذا المستودع يحتوي ملفات التحميل العامة لرُكن. الكود المصدري في مستودع خاص.
 This repository holds the public download files for Rukn. The source code
 lives in a private repository.
 
