@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="112" alt="Rukn icon">
+<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icon.png" width="112" alt="Rukn icon">
 
 # رُكن · Rukn
 
@@ -21,15 +21,15 @@
 
 ## لقطات من التطبيق · Screenshots
 
-![الرئيسية](docs/screenshots/rukn-home-gold-dark.png)
+![الرئيسية](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-home-gold-dark.png)
 
 | المصحف | مواقيت الصلاة |
 |---|---|
-| ![المصحف](docs/screenshots/rukn-quran-reader.png) | ![مواقيت الصلاة](docs/screenshots/rukn-prayer.png) |
+| ![المصحف](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-quran-reader.png) | ![مواقيت الصلاة](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-prayer.png) |
 
 | الختمة | الثيمات |
 |---|---|
-| ![الختمة](docs/screenshots/rukn-khatmah.png) | ![الثيمات](docs/screenshots/rukn-themes.png) |
+| ![الختمة](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-khatmah.png) | ![الثيمات](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-themes.png) |
 
 ## التحميل · Download
 
