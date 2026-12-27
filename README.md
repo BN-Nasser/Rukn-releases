@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.svg" width="112" alt="Rukn icon">
+<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icon.png" width="112" alt="Rukn icon">
 
 # رُكن · Rukn
 
@@ -11,9 +11,9 @@
 [![Downloads](https://img.shields.io/github/downloads/BN-Nasser/Rukn-releases/total?style=for-the-badge&color=c9a227)](https://github.com/BN-Nasser/Rukn-releases/releases)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-c9a227?style=for-the-badge)](#license)
 
-[**<img src="docs/icons/download.svg" width="18" height="18" alt=""> تحميل أحدث إصدار**](https://github.com/BN-Nasser/Rukn-releases/releases/latest) ·
-[**<img src="docs/icons/globe.svg" width="18" height="18" alt=""> الموقع**](https://get-rukn.vercel.app) ·
-[**<img src="docs/icons/package.svg" width="18" height="18" alt=""> كل الإصدارات**](https://github.com/BN-Nasser/Rukn-releases/releases)
+[**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/download.svg" width="18" height="18" alt=""> تحميل أحدث إصدار**](https://github.com/BN-Nasser/Rukn-releases/releases/latest) ·
+[**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> الموقع**](https://get-rukn.vercel.app) ·
+[**<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/package.svg" width="18" height="18" alt=""> كل الإصدارات**](https://github.com/BN-Nasser/Rukn-releases/releases)
 
 </div>
 
@@ -21,25 +21,25 @@
 
 ## لقطات من التطبيق · Screenshots
 
-<img src="docs/screenshots/rukn-home-gold-dark.png" width="860" alt="الرئيسية">
+<img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-home-gold-dark.png" width="860" alt="الرئيسية">
 
 | المصحف | مواقيت الصلاة |
 |---|---|
-| ![المصحف](docs/screenshots/rukn-quran-reader.png) | ![مواقيت الصلاة](docs/screenshots/rukn-prayer.png) |
+| ![المصحف](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-quran-reader.png) | ![مواقيت الصلاة](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-prayer.png) |
 
 | الختمة | الثيمات |
 |---|---|
-| ![الختمة](docs/screenshots/rukn-khatmah.png) | ![الثيمات](docs/screenshots/rukn-themes.png) |
+| ![الختمة](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-khatmah.png) | ![الثيمات](https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/screenshots/rukn-themes.png) |
 
 ## التحميل · Download
 
 | النظام | التحميل |
 |---|---|
-| <img src="docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — Snap** | `sudo snap install rukn` |
-| <img src="docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — APT (Ubuntu)** | انظر بالأسفل |
-| <img src="docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — AppImage / .deb / Flatpak** | [أحدث إصدار](https://github.com/BN-Nasser/Rukn-releases/releases/latest) |
-| <img src="docs/icons/windows.svg" width="18" height="18" alt=""> **Windows** | [أحدث إصدار](https://github.com/BN-Nasser/Rukn-releases/releases/latest) |
-| <img src="docs/icons/globe.svg" width="18" height="18" alt=""> **الموقع** | [get-rukn.vercel.app](https://get-rukn.vercel.app) |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — Snap** | `sudo snap install rukn` |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — APT (Ubuntu)** | انظر بالأسفل |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/linux.svg" width="18" height="18" alt=""> **Linux — AppImage / .deb / Flatpak** | [أحدث إصدار](https://github.com/BN-Nasser/Rukn-releases/releases/latest) |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/windows.svg" width="18" height="18" alt=""> **Windows** | [أحدث إصدار](https://github.com/BN-Nasser/Rukn-releases/releases/latest) |
+| <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/globe.svg" width="18" height="18" alt=""> **الموقع** | [get-rukn.vercel.app](https://get-rukn.vercel.app) |
 
 ### Linux — APT
 
@@ -57,13 +57,13 @@ sudo snap install rukn
 
 ## ما بداخله · What's inside
 
-- <img src="docs/icons/book.svg" width="18" height="18" alt=""> **المصحف** — صفحات بخطوط المصحف الدقيقة، مع التفسير في الصفحة المقابلة.
-- <img src="docs/icons/bookmark.svg" width="18" height="18" alt=""> **سبعة تفاسير حرفية** — الميسر، الجلالين، السعدي، البغوي، ابن كثير، القرطبي، الطبري.
-- <img src="docs/icons/beads.svg" width="18" height="18" alt=""> **الأذكار وحصن المسلم** — بتصنيفات واضحة وعدّادات.
-- <img src="docs/icons/mosque.svg" width="18" height="18" alt=""> **مواقيت الصلاة** — مع التنبيهات.
-- <img src="docs/icons/repeat.svg" width="18" height="18" alt=""> **الختمة** — معالج تكرار ومتابعة للورد اليومي.
-- <img src="docs/icons/cap.svg" width="18" height="18" alt=""> **دورات وكتب** — مكتبة كبيرة تُحمَّل عند الحاجة.
-- <img src="docs/icons/moon.svg" width="18" height="18" alt=""> **يعمل دون اتصال** — بياناتك على جهازك، بثيمات فاخرة وواجهة عربية كاملة.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/book.svg" width="18" height="18" alt=""> **المصحف** — صفحات بخطوط المصحف الدقيقة، مع التفسير في الصفحة المقابلة.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/bookmark.svg" width="18" height="18" alt=""> **سبعة تفاسير حرفية** — الميسر، الجلالين، السعدي، البغوي، ابن كثير، القرطبي، الطبري.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/beads.svg" width="18" height="18" alt=""> **الأذكار وحصن المسلم** — بتصنيفات واضحة وعدّادات.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/mosque.svg" width="18" height="18" alt=""> **مواقيت الصلاة** — مع التنبيهات.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/repeat.svg" width="18" height="18" alt=""> **الختمة** — معالج تكرار ومتابعة للورد اليومي.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/cap.svg" width="18" height="18" alt=""> **دورات وكتب** — مكتبة كبيرة تُحمَّل عند الحاجة.
+- <img src="https://raw.githubusercontent.com/BN-Nasser/Rukn-releases/main/docs/icons/moon.svg" width="18" height="18" alt=""> **يعمل دون اتصال** — بياناتك على جهازك، بثيمات فاخرة وواجهة عربية كاملة.
 
 ## عن هذا المستودع
 
